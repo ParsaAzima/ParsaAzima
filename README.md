@@ -1,46 +1,22 @@
-# 👋 Hey, I'm Ronin
+# Ronin
 
-🚀 Programmer | Cybersecurity Enthusiast | Linux User
+**Software Developer · Systems Programming · Open Source**
 
-I'm passionate about building software, learning low-level programming, exploring cybersecurity, and creating useful tools.
+I build software, explore low-level programming, and contribute to open-source projects. My interests include operating systems, cybersecurity, and developer tools.
 
-## 💻 Tech Stack
+### Technologies
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+**Languages:** C, C++, C#, Python, PHP, JavaScript, Rust  
+**Frameworks:** Django, PyQt  
+**Tools:** Linux, Git
 
-### Frameworks & Tools
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![PyQt](https://img.shields.io/badge/PyQt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### Interests
+
+- Operating Systems & Systems Programming
+- Cybersecurity
+- Software Architecture
+- Open Source Development
 
 ---
 
-## 🔥 Current Interests
-
-- Cybersecurity & CEH
-- Web Development
-- Rust Programming
-- Linux & System Programming
-- ESP32 Projects
-- Open Source
-
----
-
-
-## 🎯 Goals
-
-- Improve Rust skills
-- Build more open-source projects
-- Learn advanced cybersecurity concepts
-- Create useful developer tools
-
----
-
-> "Code. Learn. Build. Repeat."
+*Code. Learn. Build.*
