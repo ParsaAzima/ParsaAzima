@@ -17,12 +17,6 @@ I build software, explore low-level programming, and contribute to open-source p
 - Software Architecture
 - Open Source Development
 
-
-## Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ParsaAzima&layout=compact&theme=tokyonight&langs_count=10)
-
-
 ---
 
 *Code. Learn. Build.*
